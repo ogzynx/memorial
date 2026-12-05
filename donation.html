@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<script>
+    function fDonate(){
+        var ausgabe="";
+        var input = document.getElementById("bluh").value;
+
+        if (input == 0) {
+
+	ausgabe = ausgabe + "fuck you"
+
+} else {
+
+	ausgabe = ausgabe + "thank you for the " + input + " bucks ^^"
+
+}
+
+document.getElementById("bleh").innerHTML = ausgabe;
+
+    }
+</script>
+<body>
+    <center>
+
+    <h1>Donate</h1>
+    <p style="margin-right: 60%;">(the demons that took his life)</p><img src="https://cdn.discordapp.com/attachments/1570073810755911792/1570925064067489802/image.png?ex=6b1535b9&is=6b13e439&hm=7f40fe0cee512dd3fa75c21268775603c5bd1bbd4b9129070e027f8803c29b96&" alt="da goat" style="height: 300px;"> <br><br><br>
+    <input id="bluh" type="number" value="0"> <button onClick="fDonate();">press to donate!!!</button>
+
+    <p>donate if you want to contribute to their death</p> <br><br><br>
+    <div id="bleh"></div>
+    <a href="index.html" style="margin-left: 85%;">go back</a>
+    </center>
+</body>
+</html>
